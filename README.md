@@ -1,14 +1,15 @@
+
 <h2 align="center">Hi, I'm Umut Baturalp 👋</h2>
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&repeat=false&width=600&height=35&lines=Computer+Engineering+%C2%B7+React+Native+Developer+%C2%B7+SaaS+Builder"
-    alt="Computer Engineering · Mobile App Developer · SaaS Builder"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&repeat=false&width=750&height=35&lines=Computer+Engineering+%C2%B7+Software+Developer+%C2%B7+SaaS+Builder+%C2%B7+R%26D"
+    alt="Computer Engineering · Software Developer · SaaS Builder · R&D"
   />
 </p>
 
 <p align="center">
-  <sub>I build cross-platform mobile applications and scalable web products.</sub>
+  <sub>Building scalable software products and exploring intelligent technologies.</sub>
 </p>
 
 <p align="center">
@@ -39,23 +40,33 @@
 
 ### About Me
 
-- <sub>🎓 Computer Engineering student</sub>
-- <sub>📱 React Native developer focused on cross-platform mobile products</sub>
-- <sub>🧩 Building mobile applications, SaaS products and web platforms</sub>
-- <sub>🌍 Developing multilingual applications for Android and iOS</sub>
-- <sub>🧠 Interested in AI-powered products and scalable software architecture</sub>
+<sub>
+  Computer Engineering student and software developer with experience in cross-platform mobile applications, backend systems and SaaS products. Currently exploring artificial intelligence, computer vision and intelligent automation systems.
+  Focused on building scalable, efficient and production-ready software.
+</sub>
 
 ### Tech Stack
+
+#### Languages
+
+<p>
+  <img
+    height="38"
+    src="https://skillicons.dev/icons?i=javascript,typescript,python,html,css"
+    alt="Languages"
+  />
+</p>
 
 #### Mobile & Frontend
 
 <p>
   <img
     height="38"
-    src="https://skillicons.dev/icons?i=react,redux,javascript,nextjs,html,css"
+    src="https://skillicons.dev/icons?i=react,redux,nextjs"
     alt="Mobile and frontend technologies"
   />
 </p>
+
 
 #### Backend & Database
 
@@ -67,22 +78,50 @@
   />
 </p>
 
+#### Cloud, Infrastructure & Deployment
+
+<p>
+  <img
+    height="38"
+    src="https://skillicons.dev/icons?i=aws,vercel,cloudflare,firebase"
+    alt="Cloud and infrastructure platforms"
+  />
+  <img
+    height="38"
+    src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/digital-ocean.svg"
+    alt="DigitalOcean"
+  />
+  <img
+    height="38"
+    src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/coolify.svg"
+    alt="Coolify"
+  />
+</p>
+
 #### Tools & Platforms
 
 <p>
   <img
     height="38"
-    src="https://skillicons.dev/icons?i=git,github,npm,figma,postman,androidstudio,apple,vercel,cloudflare,aws,vscode"
+    src="https://skillicons.dev/icons?i=git,github,npm,figma,postman,androidstudio,apple,vscode"
     alt="Tools and platforms"
   />
 </p>
 
+
+<sub>Currently exploring:</sub>
+
+- <sub>Machine Learning & Deep Learning</sub>
+- <sub>Computer Vision & Object Detection</sub>
+- <sub>Large Language Models & MCP</sub>
+- <sub>Intelligent Systems & Automation</sub>
+
 ### Highlights
 
-- <sub>🚀 5+ mobile applications published on the App Store and Google Play</sub>
-- <sub>📱 Cross-platform product development for Android and iOS</sub>
-- <sub>🧩 Experience across mobile applications, SaaS products and web platforms</sub>
-- <sub>⚙️ End-to-end involvement from development to production deployment</sub>
+- <sub>5+ mobile applications published on the App Store and Google Play</sub>
+- <sub>Cross-platform mobile, web and backend development experience</sub>
+- <sub>End-to-end software product development</sub>
+- <sub>Academic research in artificial intelligence and computer vision</sub>
 
 ### GitHub Statistics
 
@@ -93,7 +132,6 @@
     alt="GitHub streak statistics"
   />
 </p>
-  
 
 ### Contribution Activity
 
