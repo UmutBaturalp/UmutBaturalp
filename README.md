@@ -109,7 +109,7 @@
 </p>
 
 
-<sub>Currently exploring:</sub>
+### Highlights
 
 - <sub>Machine Learning & Deep Learning</sub>
 - <sub>Computer Vision & Object Detection</sub>
