@@ -1,5 +1,5 @@
 
-<h2 align="center">Hi, I'm Umut Baturalp 👋</h2>
+<h2 align="center">Hi, I'm Umut Baturalp</h2>
 
 <p align="center">
   <img
